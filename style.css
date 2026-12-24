@@ -72,10 +72,38 @@ nav{
     }
 
     .twice2{
-        background-color: violet;
-        height: 30vh;
+        /* background-color: violet; */
+        /* height: 30vh; */
         min-height: 30vh;
 
+        .set{
+            background-color:  #C4A58A;
+            min-height: 28vh;
+            width: 20%;
+            /* border-top-left-radius: 100px; */
+            /* border-top-right-radius: 100px; */
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            box-shadow: -3px -3px 12px gray;
+
+            .robot{
+                font-size: 2vw;
+                color: #0d6b68;
+                border: 2px solid white;
+                /* border-top-right-radius: 50px; */
+                /* border-bottom-left-radius: 50px; */
+                /* border-radius: 100px; */
+                padding: 0px 10px;
+                /* rotate: 25deg; */
+            }
+
+            p{
+                font-size: 1.5vw;
+                color: white;
+                /* text-align: center; */
+            }
+        }
 
     }
 }

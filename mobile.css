@@ -63,5 +63,24 @@
             }
         }
 
+        .twice2{
+            /* flex-direction: column; */
+            gap: 20px;
+            .set{
+                min-height: 18vh;
+                width: 90%;
+                gap: 20px;
+                /* flex-direction: column; */
+
+                .robot{
+                    font-size: 5vw;
+                    padding: 5px 10px;
+                }
+                p{
+                    font-size: 6vw;
+                }
+            }
+        }
+
     }
 }
