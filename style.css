@@ -1,0 +1,82 @@
+html,body{
+    overflow-x: hidden;
+}
+
+
+nav{
+    li:hover{
+        color: #0d6b68;
+        cursor: pointer;
+    }
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(100px);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slide2 {
+    from {
+        transform: scale(.4);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
+
+/* SECTION A START  */
+.cont1{
+    background-image: url(./images/ihero-bg.jpg);
+
+    .twice{
+        /* background-color: burlywood; */
+        min-height: 65vh;
+        /* height: 65vh; */
+        width: 85%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    
+
+        .duo{
+            /* height: 95%; */
+            min-height: 95%;
+            width: 48%;
+            /* background-color: cadetblue; */
+
+            span{
+                color: #0d6b68;
+                /* font-weight: bold; */
+            }
+        }
+
+        .duo2{
+            /* background-color: slategray; */
+            display: flex;
+            align-items: center;
+            justify-content: start;
+
+            .ihero{
+                height: 80%;
+                width: 70%;
+                /* border-top-right-radius: 50px; */
+                /* border-bottom-right-radius: 50px; */
+            }
+        }
+    }
+
+    .twice2{
+        background-color: violet;
+        height: 30vh;
+        min-height: 30vh;
+
+
+    }
+}
+/* SECTION A END */

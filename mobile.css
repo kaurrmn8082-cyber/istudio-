@@ -1,0 +1,63 @@
+@media screen and (max-width:768px) {
+    nav{
+        ul {
+            animation: slide .2s linear;
+            display: none;
+            /* background-color: aqua; */
+            flex-direction: column;
+            position: absolute;
+            max-width: 50%;
+            min-height: 27vh;
+            top: 65px;
+            padding: 10px;
+            right: 0;
+            color: white;
+            background-color: #6ec9c6;
+            border-radius: 0px;
+            border-radius: 20px;
+        }
+
+        li {
+            /* display: none; */
+            animation: slide2 .3s linear;
+        }
+
+        .show {
+            display: flex;
+            /* flex-direction: column; */
+        }
+
+        .menu {
+            position: relative;
+            display: block;
+            font-size: 25px;
+        }
+    }
+
+    .cont1{
+        .twice{
+            text-align: center;
+            flex-direction: column;
+            width: 100%;
+
+            .duo{
+                height: 50%;
+                min-height: 50%;
+                width: 96%;
+            }
+            .duo2{
+                margin-left: 50px;
+                height: 50%;
+                min-height: 50%;
+                width: 90%;
+                /* justify-content: center; */
+                .ihero{
+                    height: 60%;
+                    min-height: 60%;
+                    width: 75%;
+                }
+            }
+        }
+
+    }
+}

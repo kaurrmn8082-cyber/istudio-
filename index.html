@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+    <link rel="stylesheet" href="./style.css">
+   <link rel="stylesheet" href="./mobile.css">
+</head>
+
+
+<body>
+    <nav class="flex items-center justify-between fixed py-3 px-25 bg-white w-full">
+        <h1 class="text-[30px] md:text-[3vw] font-medium">iSTUDIO</h1>
+        <ul class="ul flex items-center justify-evenly text-[18px] w-[50%]">
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Projects</li>
+        <li>pages</li>
+        <li>Contact</li>
+        </ul>
+        <i class="menu md:hidden ri-menu-line"></i>
+    </nav>
+
+    <!-- SECTION A START -->
+     <section class="cont1 min-h-[100vh] flex flex-col items-center gap-5 pt-30 md:pt-50 bg-gray-00">
+        <!-- FIRST CHILD -->
+        <div class="twice">
+            <div class="duo">
+                <h1 class="text-[2.6rem] md:text-[5.2vw] pt-6">We Make Your <span class="animate-pulse hover:animate-none">🏠</span> <span>Home</span> Better</h1>
+                <h3 class="text-[1rem] md:text-[1.5vw] mx-auto text-white bg-[#0e8884] shadow-md shadow-[#0d6b68] py-4 px-2 mt-5 text-center w-[90%] flex justify-center">An Award Winning Studio Since 1990</h3>
+            </div>
+            
+            <div class="duo duo2">
+                <div class="rect absolute bg-[#0d6b68] h-[28%] w-[45%] md:h-[60%] md:w-[20%] right-12 md:right-50 [box-shadow:5px_0px_10px_0px_rgb(13_107_104_/_70%)]"></div>
+                <img src="./images/ihero-slider-2.jpg" alt="" class="ihero relative">
+            </div>
+        </div>
+
+        <!-- SECOND CHILD  -->
+        <div class="twice twice2">
+            
+        </div>
+     </section>
+    <!-- SECTION A END -->
+</body>
+
+
+<script>
+        let menu = document.querySelector(".menu")
+        let ul = document.querySelector(".ul")
+
+        menu.addEventListener("click",()=>{
+            ul.classList.toggle("show")
+        })
+    </script>
+</html>
+
+
+
