@@ -122,4 +122,20 @@
         }
     }
     /* SECTION B END  */
+
+    /* SECTION C START  */
+    .cont3{
+        .choose{
+            width: 95%;
+        }
+
+        .choose{
+            gap: 20px;
+            .category{
+                min-height: 35vh;
+                width: 100%;
+            }
+        }
+    }
+    /* SECTION C END  */
 }
