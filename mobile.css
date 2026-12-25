@@ -38,6 +38,8 @@
         }
     }
 
+
+    /* SECTION A START  */
     .cont1{
         .twice{
             text-align: center;
@@ -83,4 +85,41 @@
         }
 
     }
+    /* SECTION A END  */
+
+
+
+    /* SECTION B START  */
+    .cont2{
+        .studio{
+            width: 100%;
+            min-height: 40vh;
+
+            .twin{
+                min-height: 28vh;
+            }
+        }
+
+        .studio2{
+            h1{
+                text-align: center;
+            }
+            p{
+                text-align: center;
+                padding: 0 5px;
+                padding-top: 20px;
+            }
+            .service{
+
+                .support{
+                    min-height: 13vh;
+                    width: 30%;
+                    font-size: 13px;
+                    
+                    /* gap: 60px; */
+                }
+            }
+        }
+    }
+    /* SECTION B END  */
 }
