@@ -30,7 +30,7 @@ nav{
     }
 }
 
-/* SECTION A START  */
+/* SECTION A */
 .cont1{
     background-image: url(./images/ihero-bg.jpg);
 
@@ -107,10 +107,10 @@ nav{
 
     }
 }
-/* SECTION A END */
 
 
-/* SECTION B START  */
+
+/* SECTION B */
 .cont2{
     .studio{
         /* background-color: bisque; */
@@ -153,10 +153,10 @@ nav{
         }
     }
 }
-/* SECTION B END  */
 
 
-/* SECTION C START  */
+
+/* SECTION C */
 .cont3{
     .choose{
         /* background-color: cornflowerblue; */
@@ -205,4 +205,72 @@ nav{
         }
     }
 }
-/* SECTION C END  */
+
+/* SECTION D  */
+.cont4{
+  .latest{
+    min-height: 75vh;
+    width: 40%;
+    color: white;
+    text-align: center;
+    background-color: #0d6b68;
+  }
+
+  .latest2{
+    /* background-color: violet; */
+    width: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    /* justify-content: space-between; */
+
+    .project{
+        position: relative;
+        overflow: hidden;
+        min-height: 37.5vh;
+        width: 33.2%;
+        /* background-color: #C4A58A; */
+        background-image: url(./images/iproject-1.jpg);
+        background-size: cover;
+
+        .overlay{
+            display: flex;
+            flex-direction: column;
+            /* align-items: start; */
+            justify-content: end;
+            position: absolute;
+            inset: 0;
+            background-color: rgba(0,0,0,0.3);
+
+            h4{
+                font-size: 1.8vw;
+            }
+            h5{
+                padding-bottom: 5px;
+            }
+        }
+    }
+
+    .project2{
+        background-image: url(./images/iproject-2.jpg);
+    }
+
+    .project3{
+        background-image: url(./images/iproject-3.jpg);
+    }
+
+    .project4{
+        background-image: url(./images/iproject-4.jpg);
+    }
+
+    .project5{
+        background-image: url(./images/iproject-5.jpg);
+    }
+
+    .project6{
+        background-image: url(./images/iproject-6.jpg);
+    }
+
+  }
+    
+}

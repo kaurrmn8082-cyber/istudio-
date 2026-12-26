@@ -39,7 +39,7 @@
     }
 
 
-    /* SECTION A START  */
+    /* SECTION A */
     .cont1{
         .twice{
             text-align: center;
@@ -85,11 +85,10 @@
         }
 
     }
-    /* SECTION A END  */
 
 
 
-    /* SECTION B START  */
+    /* SECTION B */
     .cont2{
         .studio{
             width: 100%;
@@ -121,9 +120,10 @@
             }
         }
     }
-    /* SECTION B END  */
 
-    /* SECTION C START  */
+
+
+    /* SECTION C */
     .cont3{
         .choose{
             width: 95%;
@@ -137,5 +137,27 @@
             }
         }
     }
-    /* SECTION C END  */
+    
+
+    /* SECTION D */
+    .cont4{
+        .latest{
+            width: 100%;
+            min-height: 30vh;
+        }
+
+        .latest2{
+            .project{
+                width: 100%;
+
+                .overlay{
+                    h4{
+                        font-size: 30px;
+                    }
+                }
+            }
+        }
+    }
+
+    
 }
