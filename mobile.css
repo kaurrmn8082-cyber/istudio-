@@ -203,4 +203,29 @@
         }
     }
     
+
+    /* SECTION 7  */
+    .cont7{
+        text-align: center;
+        .letter{
+            width: 100%;
+            min-height: 40vh;
+        }
+
+        .news{
+            width: 100%;
+
+            form{
+                width: 90%;
+                margin: 20px auto;
+
+                    .msg{
+                        top: 15px;
+                    }
+            }
+        }
+        p{
+            margin: 0 auto;
+        }
+    }
 }
