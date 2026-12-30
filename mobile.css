@@ -228,4 +228,21 @@
             margin: 0 auto;
         }
     }
+
+    /* SECTION 8 */
+    .cont8{
+        .footer{
+            width: 100%;
+
+            .details{
+                min-height: 30vh;
+                width: 100%;
+                text-align: center;
+
+                .app{
+                    margin: 0 auto;
+                }
+            }
+        }
+    }
 }
