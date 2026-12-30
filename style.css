@@ -331,3 +331,92 @@ nav{
 
     }
 }
+
+/* SECTION 6  */
+.cont6{
+    background-color: #e3f8f7;
+    .designer{
+        /* background-color:wheat; */
+        min-height: 15vh;
+        width: 80%;
+        margin: 0 auto;
+        padding-top: 30px;
+    }
+
+    .designer2{
+        /* background-color: violet; */
+        min-height: 60vh;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 0;
+
+        .professionals{
+            /* background-color: cadetblue; */
+            min-height: 50vh;
+            width: 23%;
+            overflow: hidden;
+            position: relative;
+
+            .choose{
+                /* background-color: #c98d5a; */
+                min-height: 48vh;
+                /* width: 23%; */
+                transition: .3s ease-in;
+                position: absolute;
+            }
+
+            .content{
+                color: white;
+                min-height: 17vh;
+                width: 100%;
+                position: absolute;
+                /* z-index: 1; */
+                bottom: 0;
+                background-color: rgba(64, 64, 64, 0.3);
+                text-align: center;
+
+                h1{
+                    background-color: #169d98;
+                    width: 30%;
+                    padding: 4px;
+                    margin: 0 auto;
+                }
+                p{
+                    margin: 7px 0;
+                }
+
+                .app{
+                    /* background-color: #C4A58A; */
+                    width: 80%;
+                    min-height: 7vh;
+                    margin: 0 auto;
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: center;
+                    justify-content: space-evenly;
+                    padding-bottom: 6px;
+
+                    .emo{
+                        /* border: 2px solid #0d6b68; */
+                        background-color: #169d98;
+                        color: white;
+                        padding: 4px 8px;
+                        font-size: 16px;
+                        border-radius: 50px;
+                    }
+                    .emo:hover{
+                        cursor: pointer;
+                        background-color: #C4A58A;
+                    }
+                }
+            }
+            
+        }
+        .professionals:hover .choose{
+                scale: 1.15;
+                cursor: pointer;
+            }
+    }
+}

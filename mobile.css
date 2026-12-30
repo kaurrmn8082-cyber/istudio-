@@ -179,5 +179,28 @@
             }
         }
     }
+
+    /* SECTION 6 */
+    .cont6{
+        .designer{
+            width: 100%;
+            text-align: center;
+        }
+
+        .designer2{
+            .professionals{
+                width: 100%;
+
+                .content{
+                    .app{
+                        .emo{
+                            font-size: 22px;
+                            padding: 5px 10px;
+                        }
+                    }
+                }
+            }
+        }
+    }
     
 }
