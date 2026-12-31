@@ -9,8 +9,10 @@
   href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
   rel="stylesheet"
 />
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
     <link rel="stylesheet" href="./style.css">
-   <link rel="stylesheet" href="./mobile.css">
+    <link rel="stylesheet" href="./mobile.css">
 </head>
 
 
@@ -18,12 +20,24 @@
     <nav class="flex items-center justify-between fixed z-1 py-3 px-25 bg-white w-full">
         <h1 class="text-[30px] md:text-[3vw] font-medium">iSTUDIO</h1>
         <ul class="ul flex items-center justify-evenly text-[18px] w-[50%]">
-        <li>Home</li>
-        <li>About</li>
-        <li>Services</li>
-        <li>Projects</li>
-        <li>pages</li>
-        <li>Contact</li>
+        <li>
+            <a href="./index.html">HOME</a>
+        </li>
+        <li>
+            <a href="./about.html">About</a>
+        </li>
+        <li>
+            <a href="./services.html">Services</a>
+        </li>
+        <li>
+            <a href="./projects.html">Projects</a>
+        </li>
+        <li>
+            Pages
+        </li>
+        <li>
+            <a href="./contact.html">Contact</a>
+        </li>
         </ul>
         <i class="menu md:hidden ri-menu-line"></i>
     </nav>
@@ -32,7 +46,7 @@
      <section class="cont1 min-h-[100vh] flex flex-col items-center gap-10 pt-30 md:pt-50 bg-gray-00">
         <!-- FIRST CHILD -->
         <div class="twice">
-            <div class="duo">
+            <div class="duo" data-aos="zoom-out" data-aos-duration="800">
                 <h1 class="text-[2.6rem] md:text-[5.2vw] pt-6">We Make Your 🏠</span> <span>Home</span> Better</h1>
                 <h3 class="text-[1rem] md:text-[1.5vw] mx-auto text-white bg-[#0e8884] shadow-md shadow-[#0d6b68] py-4 px-2 mt-5 text-center w-[90%] flex justify-center">An Award Winning Studio Since 1990</h3>
             </div>
@@ -45,19 +59,19 @@
 
         <!-- SECOND CHILD  -->
         <div class="twice twice2">
-            <div class="set">
+            <div class="set" data-aos="zoom-in" data-aos-duration="800">
                 <i class="robot ri-robot-2-fill"></i>
                 <p>Crafted  <br>Furniture</p>
             </div>
-            <div class="set">
+            <div class="set" data-aos="zoom-in" data-aos-duration="1000">
                 <i class="robot ri-robot-2-fill"></i>
                 <p>Sustainable <br>Material</p>
             </div>
-            <div class="set">
+            <div class="set"  data-aos="zoom-in" data-aos-duration="1000">
                 <i class="robot ri-robot-2-fill"></i>
                 <p>Innovative <br>Architects</p>
             </div>
-            <div class="set">
+            <div class="set"  data-aos="zoom-in" data-aos-duration="800">
                 <i class="robot ri-robot-2-fill"></i>
                 <p>Budget <br>Friendly</p>
             </div>
@@ -69,8 +83,8 @@
      <section class="cont2 min-h-[80vh] md:w-[80%] mx-auto flex md:flex-row flex-col items-center justify-between bg-red-00 my-20 p-2">
         
         <div class="studio">
-            <img src="./images/iabout-1 (1).jpg" alt="" class="twin">
-            <img src="./images/iabout-2 (1).jpg" alt="" class="twin">
+            <img src="./images/iabout-1 (1).jpg" alt="" class="twin" data-aos="flip-left" data-aos-duration="1500">
+            <img src="./images/iabout-2 (1).jpg" alt="" class="twin" data-aos="flip-right" data-aos-duration="1500">
         </div>
         
         <div class="studio studio2">
@@ -79,16 +93,16 @@
 
             <!-- SET 4  -->
             <div class="service min-h-[25vh] flex flex-wrap border-black md:gap-1 items-center justify-evenly md: pt-3 bg-pink-00 gap-5 mx-auto w-[90%] md:w-[100%]">
-                <div class="support">
+                <div class="support" data-aos="fade-left" data-aos-duration="1000">
                     <p>Award <br> Winning</p>
                 </div>
-                <div class="support">
+                <div class="support" data-aos="fade-left" data-aos-duration="1000">
                     <p>24/7 <br> Support</p>
                 </div>
-                <div class="support">
+                <div class="support" data-aos="fade-left" data-aos-duration="1000">
                     <p>Professional <br> Staff</p>
                 </div>
-                <div class="support">
+                <div class="support" data-aos="fade-left" data-aos-duration="1000">
                     <p>Fair <br> Prices</p>
                 </div>
             </div>
@@ -105,34 +119,34 @@
         </div>
 
         <div class="choose choose2">
-            <div class="category border-4 border-[#0d6b68] border-double">
+            <div class="category border-4 border-[#0d6b68] border-double" data-aos="fade-up" data-aos-duration="500">
                 <!-- <div class="stylo absolute z-1 bottom-0 right-0 h-[50px] w-[50px] rounded-[100px] bg-pink-600"></div> -->
                 <!-- <div class="stylo absolute z-1 bottom-0 left-0 h-[50px] w-[50px] rounded-[100px] bg-pink-600"></div> -->
                  <i class="ri-calendar-2-line emoji"></i>
                  <h1>25+ years experience</h1>
                  <p>Clita erat ipsum et lorem et sit, sed stet no labore lorem sit. Sanctus clita duo justo et tempor eirmod magna dolore erat amet</p>
             </div>
-            <div class="category border-4 border-[#0d6b68] border-double">
+            <div class="category border-4 border-[#0d6b68] border-double" data-aos="fade-up" data-aos-duration="700">
                 <i class="ri-list-check-3 emoji"></i>
                 <h1>Best Interior Design</h1>
                 <p>Clita erat ipsum et lorem et sit, sed stet no labore lorem sit. Sanctus clita duo justo et tempor eirmod magna dolore erat amet</p>
             </div>
-            <div class="category border-4 border-[#0d6b68] border-double">
+            <div class="category border-4 border-[#0d6b68] border-double" data-aos="fade-up" data-aos-duration="900">
                 <i class="ri-pencil-ruler-2-fill emoji"></i>
                 <h1>Innovative Architects</h1>
                 <p>Clita erat ipsum et lorem et sit, sed stet no labore lorem sit. Sanctus clita duo justo et tempor eirmod magna dolore erat amet</p>
             </div>
-            <div class="category border-4 border-[#0d6b68] border-double">
+            <div class="category border-4 border-[#0d6b68] border-double" data-aos="fade-up" data-aos-duration="500">
                 <i class="ri-user-3-fill emoji"></i>
                 <h1>Customer Satisfaction</h1>
                 <p>Clita erat ipsum et lorem et sit, sed stet no labore lorem sit. Sanctus clita duo justo et tempor eirmod magna dolore erat amet</p>
             </div>
-            <div class="category border-4 border-[#0d6b68] border-double">
+            <div class="category border-4 border-[#0d6b68] border-double" data-aos="fade-up" data-aos-duration="700">
                 <i class="ri-wallet-fill emoji"></i>
                 <h1>Budget Friendly</h1>
                 <p>Clita erat ipsum et lorem et sit, sed stet no labore lorem sit. Sanctus clita duo justo et tempor eirmod magna dolore erat amet</p>
             </div>
-            <div class="category border-4 border-[#0d6b68] border-double">
+            <div class="category border-4 border-[#0d6b68] border-double" data-aos="fade-up" data-aos-duration="900">
                 <i class="ri-coupon-fill emoji"></i>
                 <h1>Sustainable Material</h1>
                 <p>Clita erat ipsum et lorem et sit, sed stet no labore lorem sit. Sanctus clita duo justo et tempor eirmod magna dolore erat amet</p>
@@ -150,37 +164,37 @@
         </div>
 
         <div class="latest latest2">
-        <div class="project">
+        <div class="project" data-aos="zoom-in" data-aos-duration="700">
             <div class="overlay">
                 <h4>kitchen</h4>
                 <h5>72 projects</h5>
             </div>
         </div>
-        <div class="project project2">
+        <div class="project project2" data-aos="zoom-in" data-aos-duration="700">
             <div class="overlay">
                 <h4>Bathroom</h4>
                 <h5>67 projects</h5>
             </div>
         </div>
-        <div class="project project3">
+        <div class="project project3" data-aos="zoom-in" data-aos-duration="700">
             <div class="overlay">
                 <h4>Bedroom</h4>
                 <h5>53 projects</h5>
             </div>
         </div>
-        <div class="project project4">
+        <div class="project project4" data-aos="zoom-in" data-aos-duration="700">
             <div class="overlay">
                 <h4>Living room</h4>
                 <h5>32 projects</h5>
             </div>
         </div>
-        <div class="project project5">
+        <div class="project project5" data-aos="zoom-in" data-aos-duration="700">
             <div class="overlay">
                 <h4>Furniture</h4>
                 <h5>87 projects</h5>
             </div>
         </div>
-        <div class="project project6">
+        <div class="project project6" data-aos="zoom-in" data-aos-duration="700">
             <div class="overlay">
                 <h4>Rennovation</h4>
                 <h5>69 projects</h5>
@@ -192,7 +206,7 @@
 
       <!-- SECTION E  -->
        <section class="cont5 min-h-[90vh] md:w-[80%] flex md:flex-row flex-col items-center justify-between mx-auto bg-orange-00">
-        <div class="services">
+        <div class="services" data-aos="fade-left" data-aos-duration="700">
              <h1 class="text-[3rem] my-7">Our Creative <br> <span class="text-[#0d6b68] font-thin font-serif p-2 rounded-[0] bg-[#ddf3f2] border-1 border-[#0d6b68]">Services</span></h1>
              <p>Aliqu diam amet diam et eos labore. Clita erat ipsum et lorem et sit, sed stet no labore lorem sit. Sanctus clita duo justo et tempor eirmod magna dolore erat amet</p>
              <h6 class="mt-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum et tempor sit. Aliqu diam amet diam et eos labore. Clita erat ipsum et lorem et sit, sed stet no labore lorem sit. Sanctus clita duo justo et tempor eirmod magna dolore erat amet</h6>
@@ -229,7 +243,7 @@
        <!-- SECTION 6  -->
         <section class="cont6 min-h-[80vh] w-[100%] bg-sky-00 flex flex-col items-center justify-center my-16">
             <div class="designer">
-                <h1 class="text-[3rem] font-serif">Our Professional <span class="text-[#0d6b68]">DESIGNERS</span></h1>
+                <h1 class="text-[3rem] font-serif"  data-aos="fade-right" data-aos-duration="700">Our Professional <span class="text-[#0d6b68]">DESIGNERS</span></h1>
             </div>
             <div class="designer designer2">
                 <div class="professionals">
@@ -360,6 +374,10 @@
             ul.classList.toggle("show")
         })
     </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+  AOS.init();
+</script>
 </html>
 
 
